@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .outer-div {
+            background: linear-gradient(45deg, green, rgb(0, 255, 174), blue, pink);
+
+            padding: 20px;
+            overflow: hidden;
+            background-size: 100% 100%;
+            box-shadow: 0px 2px 4px rgb(0, 187, 255);
+            width: 100%;
+        }
+
+        .outer-div:hover .inner-div {
+            animation-play-state: paused;
+        }
+
+        .inner-div {
+            display: flex;
+            padding: 20px 0px;
+            width: calc(250px*5);
+            animation: sliding 5s linear infinite;
+        }
+
+
+
+        @keyframe sliding {
+            0% {
+                transform: translatex(0);
+            }
+
+            100% {
+                transform: translatex(-50%);
+            }
+        }
+
+        img {
+            width: 200px;
+            height: 150px;
+            margin-right: 20px;
+            box-shadow: 2px 2px 9px;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="outer-div">
+        <div class="inner-div">
+            <marquee>
+                <img src="download.jpg" alt="image1">
+                <img src="cutie.jpg" alt="image2">
+                <img src="nature.jpeg" alt="image3">
+                <img src="photo.jpg" alt="image4">
+                <img src="download (1).jpg" alt="image5">
+            </marquee>
+        </div>
+    </div>
+</body>
+
+</html>
